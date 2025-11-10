@@ -1,0 +1,9 @@
+{
+    "ACTION": "set",
+    "id": "prueba_automatizada",
+    "cp": "3260",
+    "domicilio": "9 de Julio",
+    "idreq": 111,
+    "ciudad": "Concepcion del Uruguay",
+    "provincia": "Entre Rios"
+}
